@@ -4,6 +4,17 @@
 
 Hotel IT since 2022, working on the systems a hotel runs on every day.
 
+## What's here
+
+Four public repositories, each with automated checks that run on every change:
+
+| Repository | What it is |
+| --- | --- |
+| [hotel-it-toolkit](https://github.com/MohamedAdel50/hotel-it-toolkit) | Daily, weekly and monthly IT checklists, plus outage playbooks for the PMS, the network and the cameras |
+| [ip-device-checker](https://github.com/MohamedAdel50/ip-device-checker) | PowerShell script that tells you which cameras, phones, TVs and access points are down |
+| [report-template](https://github.com/MohamedAdel50/report-template) | The daily operations report template, with a filled example |
+| [checkmk-network-runbook](https://github.com/MohamedAdel50/checkmk-network-runbook) | Runbook for monitoring a whole hotel network with Checkmk: hosts, SNMP, service discovery, notifications |
+
 ## Systems I work with
 
 | Area | Systems |
