@@ -1,16 +1,18 @@
-## Hi there 👋
+# Mohamed Adel
 
-<!--
-**MohamedAdel50/MohamedAdel50** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT Supervisor at Meraki and White Hills hotels, Sharm El-Sheikh, Egypt.
 
-Here are some ideas to get you started:
+I have worked in hotel IT since 2022, on the systems a hotel runs on day to day.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+
+- **Property systems:** system administrator on Opera Cloud; Sun and Vision; System Solution; SRP; eSignature
+- **Stores and inventory:** Material Control for warehouses
+- **Networks:** Cisco and Aruba switches
+- **Security and control room:** camera control room setup with iVMS; FortiGate
+- **Guest room and voice:** IP phones, IPTV
+- **Backup:** GoodSync
+
+## Currently
+
+IT Supervisor at Meraki and White Hills, Sharm El-Sheikh (2022 to today).
